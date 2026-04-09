@@ -1,0 +1,44 @@
+Project Title: IPL 2026 Momentum Pulse – "Zero-API" Tug-of-War Dashboard
+
+Objective: Build a self-contained, real-time interactive web dashboard for an IPL match (Delhi Capitals vs Gujarat Titans). The app must require ZERO external API keys and work entirely on internal logic.
+
+Core Requirements:
+
+1. The "Ghost" Match Engine (No API Needed)
+Build a JavaScript/Python backend simulation that generates a "new ball" every 5 seconds.
+
+Initial State: GT 69/1 (6.1 overs). DC Win Prob: 42%, GT Win Prob: 58%.
+
+Physics of the Match: * Randomly generate events: Dot (30%), 1 run (40%), 4 runs (15%), 6 runs (10%), Wicket (5%).
+
+Update the score, overs, and run rate dynamically.
+
+The Momentum Shift: A wicket adds +8% Win Probability to the bowling team. A six adds +5% to the batting team.
+
+2. The "Rule-Based Analyst" (No Gemini Needed)
+Instead of calling an AI API, create a local function called getAnalystCommentary(event, score).
+
+This function should return a random "Witty Headline" from a pre-defined array of 50+ aggressive, sports-style quotes based on the current leader (e.g., "DC pulling the Titans into the abyss!" or "GT flexes their muscles with that boundary!").
+
+3. The "Tug of War" UI (Framer Motion / Tailwind)
+The Rope: A central, glowing horizontal bar divided into Team Blue (DC) and Team Gold (GT).
+
+Dynamic Animation: The split-point (the knot) must slide smoothly as the Win Probability changes.
+
+The "Pull" Effect: When the knot moves, add a "particle spray" or "sparks" effect at the center point to visualize the friction of the tug-of-war.
+
+The Victory Shake: If a team’s win probability crosses 85%, the entire card should vibrate slightly to show overwhelming momentum.
+
+4. Broadcast Aesthetic
+Background: Deep navy blue with a glass-morphism effect for the scorecard.
+
+Real-time Ticker: A scrolling marquee at the bottom showing the "Analyst's" commentary.
+
+Visual Elements: Pulsing "LIVE" indicator, simulated batter/bowler names, and a "Match Day: April 8, 2026" header.
+
+5. Deployment Specs
+Framework: Next.js (for Vercel) or Python/React (for Replit).
+
+Zero-Config: No .env file should be required. The app must be "plug and play."
+
+Responsiveness: Must look like a premium sports app on both mobile and desktop.
